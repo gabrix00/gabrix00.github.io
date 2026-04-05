@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --deep: #0a0a0c;
+  --bg-surface: #161b22;
+  --text-primary: #f0f6fc;
+  --text-secondary: #8b949e;
+  --accent-primary: #79c0ff;
+  --accent-secondary: #d2a8ff;
+  --border-subtle: #30363d;
+}
+
+/* Le variabili light sono state spostate qui per mantenere il default dark richiesto */
+.light {
+  --deep: #ffffff;
+  --bg-surface: #f6f8fa;
+  --text-primary: #1f2328;
+  --text-secondary: #636c76;
+  --accent-primary: #0969da;
+  --accent-secondary: #8250df;
+  --border-subtle: #d0d7de;
+}
+
+body {
+  color: var(--text-primary);
+  background: var(--deep);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .glass-panel {
+    background-color: rgba(22, 27, 34, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
